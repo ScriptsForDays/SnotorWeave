@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+local-ai/logs/*
+!local-ai/logs/.gitkeep
+local-ai/bin/
+local-ai/llama-server.pid
+local-ai/runtime/
+local-ai/models/*.gguf
+
+Past History Chats/*.json
+!Past History Chats/.gitkeep
